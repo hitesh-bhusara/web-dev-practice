@@ -3,8 +3,8 @@ import assert from 'node:assert';
 import { normalizeInput } from './app.js';
 
 // Edge case 1
-// normalize -> "Hitesh Bhusare"
-// " Hitesh Bhusare "  -> need to trim
+// normalize -> "Hitesh Bhusara"
+// " Hitesh Bhusara "  -> need to trim
 test("that it trims the spaces", ()=> {
     const result = normalizeInput('  Hitesh Bhusara  ');
     const expected = 'Hitesh Bhusara';
